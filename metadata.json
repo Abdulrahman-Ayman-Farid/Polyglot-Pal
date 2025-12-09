@@ -1,0 +1,7 @@
+{
+  "name": "Polyglot Pal",
+  "description": "A real-time AI language tutor that helps you practice conversation via voice. Choose your target language and start speaking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
